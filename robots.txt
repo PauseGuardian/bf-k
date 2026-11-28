@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pauseguardian.github.io/bf-k/sitemap.xml
